@@ -10,7 +10,7 @@ Most NorthBridge projects manage artifacts like this:
 
 **Issues**
 
-The [issues list](https://github.com/NorthBridge/northbridge-android-community/issues?state=open) for the -community code repository holds the project backlog and is the system of record for all project enhancements and defects.
+The [issues list](https://github.com/NorthBridge/northbridge-android-community/issues?state=open) for the -community code repositories hold the project backlog and is the system of record for all project enhancements and defects.
 
 **Reference**
 
