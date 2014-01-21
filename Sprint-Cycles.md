@@ -4,7 +4,7 @@ Sprints for most NorthBridge projects have 4-week lifecycles.
 
 **Week 1** is claim week, where issues on the backlog are claimed by contributors for delivery and thus scoped into the Sprint.
 
-**Weeks 2-3** are development and testing on scoped items.
+**Weeks 2-3** are development, integration and testing on scoped items.
 
 **Week 4** is device testing week (performed by distributed testers on real devices)
 
