@@ -1,6 +1,6 @@
 [Back to Playbook Contents](https://github.com/NorthBridge/northbridge-android-community/wiki/_pages)
 
-Sprints for most projects have 4-week lifecycles.
+Sprints for most NorthBridge projects have 4-week lifecycles.
 
 **Week 1** is claim week, where issues on the backlog are claimed by contributors for delivery and thus scoped into the Sprint.
 
