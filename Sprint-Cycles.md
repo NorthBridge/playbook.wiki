@@ -1,14 +1,14 @@
 [Back to Playbook Contents](https://github.com/NorthBridge/northbridge-android-community/wiki/_pages)
 
-Sprints for this project have 4-week lifecycles.
+Sprints for most projects have 4-week lifecycles.
 
 **Week 1** is claim week, where issues on the backlog are claimed by contributors for delivery and thus scoped into the Sprint.
 
 **Weeks 2-3** are development and testing on scoped items.
 
-**Week 4** is device testing week (performed by distributed testers)
+**Week 4** is device testing week (performed by distributed testers on real devices)
 
-At the conclusion of Week 4, the integration build is advance to Production, where it may live as a Community build or advance to a Public build.
+At the conclusion of Week 4, the sprint build is advance to Production, where it may live as a Community build or advance to a Public build.
 
 ![Sprint Schedule](http://northbridgetech.org/images/sprint-schedule2.png)
 
