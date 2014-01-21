@@ -4,9 +4,9 @@ Most NorthBridge projects manage artifacts like this:
 
 **Code**
 
-[repo-name-community](https://github.com/NorthBridge) - This repository forks -ship. All development is done against branches on this repository. Pull requests from branch to master should always be reviewed. Master is always deployable code. Continuous Integration runs against master on this repo.
+[repo-name-community](https://github.com/NorthBridge) - The community repository forks -ship. All development is done against branches on this repository. Pull requests from branch to master should always be reviewed. Master is always deployable code. Continuous Integration runs against master on this repo.
 
-[repo-name-ship](https://github.com/kdflint) - This repository holds ship-ready code, pulled from -community. (At the moment this repo. is public. As we get closer to shipping the first release, we will privatize and appoint managers to oversee pulls from -community.) 
+[repo-name-ship](https://github.com/kdflint) - This repository holds ship-ready code, pulled from -community. (This repo. is private and has managers appointed to oversee pulls from -community.) 
 
 **Issues**
 
