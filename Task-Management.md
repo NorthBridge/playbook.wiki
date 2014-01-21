@@ -1,6 +1,6 @@
 [Back to Playbook Contents](https://github.com/NorthBridge/northbridge-android-community/wiki/_pages)
 
-This project uses the GitHub [Issues tool](https://github.com/NorthBridge/northbridge-android-community/issues?state=open) ![Issues](http://northbridgetech.org/images/issues-image.png) to manage tasks and workflow.
+NorthBridge projects use the GitHub Issues tool associated with the project repo. ![Issues](http://northbridgetech.org/images/issues-image.png) to manage tasks and workflow.
 
 To use common agile terminology: Tasks are represented by Issues; Sprints are represented by Milestones; the Project Backlog is represented by the Issues list as a whole.
 
