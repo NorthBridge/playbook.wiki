@@ -1,5 +1,7 @@
 [Back to Playbook Contents](https://github.com/NorthBridge/northbridge-android-community/wiki/_pages)
 
+Most NorthBridge projects manage artifacts like this:
+
 **Code**
 
 [northbridge-android-community](https://github.com/NorthBridge/northbridge-android-community) - This repository forks -ship. All development is done against branches on this repository. Pull requests from branch to master should always be reviewed. Master is always deployable code. Continuous Integration runs against master.
