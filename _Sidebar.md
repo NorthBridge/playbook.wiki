@@ -9,3 +9,7 @@
 ***
 
 ![Northbridge Technology Alliance Logo](http://northbridgetech.org/images/NB_vertical_rgb.png)
+
+*** 
+
+Special thanks to [BrowserStack](https://www.browserstack.com/) for supporting our cross-browser testing
