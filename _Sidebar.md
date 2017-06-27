@@ -2,7 +2,8 @@
 
 ***
 
-###Find us on IRC [freenode](http://webchat.freenode.net/) channel #northbridge
+<!--###Find us on IRC [freenode](http://webchat.freenode.net/) channel #northbridge-->
+###Find us on [Slack](https://northbridge-teams.slack.com)
 
 *** 
 
