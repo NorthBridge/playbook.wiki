@@ -1,4 +1,4 @@
-###Interested in volunteering with Northbridge? [Volunteer interest form](http://northbridgetech.org/index.php?view=volunteer)
+###Interested in volunteering with Northbridge? [Volunteer interest form](http://northbridgetech.org/apps/members/node/5)
 
 ***
 
